@@ -1,3 +1,5 @@
-# index.html is the privacy policy page the app stores require, not
-# application code. Keep it out of the repository's language statistics.
-index.html linguist-detectable=false linguist-vendored linguist-documentation
+# The only code file in this repository is the privacy policy page that
+# Google Play and the Samsung Galaxy Store require. It is not application
+# code, so keep it out of the repository's language statistics.
+/index.html linguist-vendored=true
+/index.html linguist-documentation=true
