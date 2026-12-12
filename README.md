@@ -30,6 +30,10 @@ Kotlin, native Android.
 
 Finished and in testing. Waiting on the Google Play developer account before publishing.
 
+## Privacy policy
+
+The privacy policy that Google Play and the Samsung Galaxy Store require is published from this repository as `index.html`. The app source is private.
+
 ---
 
 By [Beshoy Ayad](https://www.linkedin.com/in/beshoy-ayad/).
