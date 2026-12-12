@@ -26,20 +26,6 @@ Arabic and English, with right-to-left and left-to-right layouts.
 
 Kotlin, native Android.
 
-## Screenshots
-
-| Battery and stress test | Touch grid |
-| --- | --- |
-| ![Battery telemetry and stress test](screenshots/01-battery.jpg) | ![Touch grid test](screenshots/02-touch-grid.jpg) |
-
-| Cameras and flash | CPU benchmark |
-| --- | --- |
-| ![Camera and flash test](screenshots/03-camera.jpg) | ![CPU benchmark score](screenshots/04-cpu-benchmark.jpg) |
-
-| Certificate, pass | Certificate, fail |
-| --- | --- |
-| ![Device health certificate, 8 of 9 passed](screenshots/05-certificate-pass.jpg) | ![Device health certificate, 6 of 9 passed](screenshots/06-certificate-fail.jpg) |
-
 ## Status
 
 Finished and in testing. Waiting on the Google Play developer account before publishing.
